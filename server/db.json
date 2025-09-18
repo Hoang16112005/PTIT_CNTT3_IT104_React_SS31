@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Bài viết 1",
+      "image": "Ảnh bài viết 1",
+      "date": "16/11/2005",
+      "status": true,
+      "content": "Nội dung bài viết 1"
+    },
+    {
+      "id": 2,
+      "title": "Bài viết 2",
+      "image": "Ảnh bài viết 2",
+      "date": "16/11/2005",
+      "status": true,
+      "content": "Nội dung bài viết 2"
+    },
+    {
+      "title": "dqwdqwd",
+      "image": "ưdqwd",
+      "date": "Thu Sep 18 2025 08:49:12 GMT+0700 (Giờ Đông Dương)/9/2025",
+      "status": true,
+      "content": "đưqưd",
+      "id": 4
+    },
+    {
+      "title": "dqwd",
+      "image": "wqdq",
+      "date": "Thu Sep 18 2025 16:56:38 GMT+0700 (Giờ Đông Dương)/9/2025",
+      "status": true,
+      "content": "wqdqw",
+      "id": 5
+    }
+  ]
+}
